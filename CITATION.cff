@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+title: "geodatacat: Search a Global Catalogue of Geospatial Datasets"
+message: "If you use this software, please cite it as below."
+type: software
+authors:
+  - family-names: Rahimi
+    given-names: Ehsan
+    orcid: "https://orcid.org/0000-0002-8401-472X"
+  - family-names: Jung
+    given-names: Chuleui
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/ehsanrahimi666/geodatacat"
+url: "https://ehsanrahimi666.github.io/geodatacat/"
+abstract: >-
+  An R package to search, filter, map, export and cite the entries of a global
+  catalogue of geospatial datasets held in data repositories, agency
+  catalogues, cloud platforms and open-data portals.
+keywords:
+  - geospatial data
+  - remote sensing
+  - data discovery
+  - catalogue
+  - R
+references:
+  - type: dataset
+    title: "A global catalogue of geospatial datasets"
+    authors:
+      - family-names: Rahimi
+        given-names: Ehsan
+      - family-names: Jung
+        given-names: Chuleui
+    doi: "10.5281/zenodo.25416037"
+    version: "1.0.0"
+    publisher:
+      name: Zenodo

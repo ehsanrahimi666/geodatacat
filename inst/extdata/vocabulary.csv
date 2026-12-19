@@ -1,0 +1,133 @@
+field,value,definition
+themes,land cover and land use,"Land cover and land use maps, impervious surfaces and built-up area"
+themes,vegetation and forests,"Vegetation, forests, tree cover, canopy, vegetation indices, biomass, phenology and habitat maps"
+themes,agriculture,"Crops, cropland, irrigation, farms, pastures, livestock and yields"
+themes,soil,"Soil properties, soil maps and pedology"
+themes,geology and geophysics,"Geology, lithology, geophysical and geochemical surveys, faults, seismicity, volcanoes and minerals"
+themes,terrain and elevation,"Elevation, digital elevation, terrain and surface models, topography, slope and landforms"
+themes,bathymetry and seafloor,"Bathymetry, seafloor and seabed mapping"
+themes,climate and weather,"Climate and weather data, reanalyses, climate model output, precipitation, temperature, radiation and wind"
+themes,atmosphere and air quality,"Air quality, aerosols, trace gases, greenhouse gases, emissions and atmospheric composition"
+themes,water and hydrology,"Rivers, streams, discharge, catchments, lakes, reservoirs, groundwater, wetlands, floods and soil moisture"
+themes,"snow, ice and permafrost","Snow, glaciers, ice sheets and shelves, sea ice, permafrost and the cryosphere"
+themes,oceans and coasts,"Oceans, sea surface, sea level, coasts, shorelines, estuaries, tides, waves and ocean colour"
+themes,natural hazards,"Hazards and disasters: earthquakes, landslides, wildfires, burned areas, droughts, cyclones, tsunamis and subsidence"
+themes,population and settlements,"Population grids, settlements, urban areas, buildings and night-time lights"
+themes,boundaries and places,"Administrative and statistical boundaries, place names, addresses, census geography and cadastral parcels"
+themes,transport and infrastructure,"Roads, railways, ports, airports, power lines, pipelines, dams, utilities and points of interest"
+themes,socio-economic and health,"Poverty, income, economic output, health facilities, accessibility and vulnerability"
+themes,energy and resources,"Energy potential and facilities, mining, mineral and energy resources"
+themes,"planning, protected areas and land management","Protected areas, land-use plans and zoning, development plans and land management"
+themes,mobility and movement,"Mobility, traffic, trajectories and origin-destination data"
+themes,imagery and base maps,"Orthophotos, aerial and satellite images, mosaics, base maps and topographic or historical map sheets"
+themes,not assigned,"No theme found in the title, keywords or description"
+data_types,satellite product,Satellite imagery or products derived from satellite sensors
+data_types,aerial or UAV imagery,"Images from aircraft or uncrewed aerial vehicles, orthophotos and photogrammetry"
+data_types,lidar or point cloud,"Airborne, terrestrial or mobile laser scanning and other point clouds"
+data_types,elevation model,"Digital elevation, terrain, surface or canopy height models"
+data_types,gridded data,"Raster or gridded data (GeoTIFF, netCDF, grids at a stated resolution)"
+data_types,model output,"Output of climate, Earth-system or other simulation models and reanalyses"
+data_types,vector layer,"Vector GIS layers (shapefile, GeoJSON, GeoPackage, GML, KML, feature services)"
+data_types,web map service,OGC or ArcGIS map and tile services
+data_types,station or observation network,"Measurements from stations, gauges, buoys, moorings, towers or monitoring networks"
+data_types,map,"Maps, atlases and map sheets"
+data_kind,layer or product,"A spatial layer or product: a map, image, grid, vector layer, elevation model, point cloud, model output or map service"
+data_kind,observation network,Measurements from stations or monitoring networks
+data_kind,site or campaign data,"Other georeferenced data, such as measurements at a site, on a cruise or in a field campaign"
+platforms,Landsat,"Platform or sensor named in the title, keywords or description"
+platforms,Sentinel-1,"Platform or sensor named in the title, keywords or description"
+platforms,Sentinel-2,"Platform or sensor named in the title, keywords or description"
+platforms,Sentinel-3,"Platform or sensor named in the title, keywords or description"
+platforms,Sentinel-5P,"Platform or sensor named in the title, keywords or description"
+platforms,MODIS,"Platform or sensor named in the title, keywords or description"
+platforms,VIIRS,"Platform or sensor named in the title, keywords or description"
+platforms,AVHRR,"Platform or sensor named in the title, keywords or description"
+platforms,GEDI,"Platform or sensor named in the title, keywords or description"
+platforms,ICESat,"Platform or sensor named in the title, keywords or description"
+platforms,SMAP,"Platform or sensor named in the title, keywords or description"
+platforms,SMOS,"Platform or sensor named in the title, keywords or description"
+platforms,GRACE,"Platform or sensor named in the title, keywords or description"
+platforms,GPM or TRMM,"Platform or sensor named in the title, keywords or description"
+platforms,PlanetScope,"Platform or sensor named in the title, keywords or description"
+platforms,"Maxar (WorldView, QuickBird)","Platform or sensor named in the title, keywords or description"
+platforms,SPOT or Pleiades,"Platform or sensor named in the title, keywords or description"
+platforms,ALOS,"Platform or sensor named in the title, keywords or description"
+platforms,RADARSAT,"Platform or sensor named in the title, keywords or description"
+platforms,TerraSAR-X or TanDEM-X,"Platform or sensor named in the title, keywords or description"
+platforms,ASTER,"Platform or sensor named in the title, keywords or description"
+platforms,SRTM,"Platform or sensor named in the title, keywords or description"
+platforms,GOES or Himawari,"Platform or sensor named in the title, keywords or description"
+platforms,UAV,"Platform or sensor named in the title, keywords or description"
+platforms,airborne lidar,"Platform or sensor named in the title, keywords or description"
+platforms,terrestrial laser scanning,"Platform or sensor named in the title, keywords or description"
+platforms,aerial photography,"Platform or sensor named in the title, keywords or description"
+platforms,ship-borne multibeam,"Platform or sensor named in the title, keywords or description"
+resolution_class,<1 m,Finer than 1 m
+resolution_class,1-10 m,From 1 m to less than 10 m
+resolution_class,10-100 m,From 10 m to less than 100 m
+resolution_class,100 m-1 km,From 100 m to less than 1 km
+resolution_class,1-10 km,From 1 km to less than 10 km
+resolution_class,>10 km,10 km or coarser
+resolution_class,not stated,No resolution stated in the title or description
+extent,global,"A bounding box of at least 300 degrees of longitude and 100 degrees of latitude, or a title or keyword saying global or worldwide"
+extent,multi-continent,Two or more continents
+extent,regional,"One continent, or seas only"
+extent,not stated,"No bounding box, point or place name"
+regions,Africa,"Continent intersected by the bounding box or points, or named in the place names, title or keywords"
+regions,Antarctica,"Continent intersected by the bounding box or points, or named in the place names, title or keywords"
+regions,Asia,"Continent intersected by the bounding box or points, or named in the place names, title or keywords"
+regions,Europe,"Continent intersected by the bounding box or points, or named in the place names, title or keywords"
+regions,North America,"Continent intersected by the bounding box or points, or named in the place names, title or keywords"
+regions,Oceania,"Continent intersected by the bounding box or points, or named in the place names, title or keywords"
+regions,South America,"Continent intersected by the bounding box or points, or named in the place names, title or keywords"
+regions,oceans,Only seas are covered
+licence_class,CC0 or public domain,"CC0, public-domain and US government works"
+licence_class,CC BY (any),"Creative Commons Attribution, any version, including share-alike"
+licence_class,CC BY-NC (any),"Creative Commons Attribution non-commercial, any version"
+licence_class,other open licence,"Open government, Open Data Commons, Datenlizenz Deutschland, Licence Ouverte and similar open licences"
+licence_class,proprietary or restricted,"Proprietary, commercial or restricted terms"
+licence_class,other,Other stated terms
+licence_class,not stated,No licence stated
+access_route,open download,"Open licence or open-access statement, or an open portal or archive"
+access_route,web service,"Published as OGC web services (WMS, WFS, WCS)"
+access_route,free registration,Download after free registration (for example NASA Earthdata or Copernicus)
+access_route,cloud platform,"Held on a cloud platform (Google Earth Engine, Microsoft Planetary Computer, Registry of Open Data on AWS)"
+access_route,restricted or embargoed,Restricted or embargoed access
+access_route,closed,Closed access
+access_route,see link,Access terms not stated in the metadata
+record_class,dataset,"A dataset or collection, after merging versions, copies, parts and identical records"
+record_class,series,"Items of one product or publisher grouped into one entry (scenes, tiles, stations, years or per-place files); see gd_items()"
+record_class,supplement,A supplementary file of a publication
+record_class,reference resource,"A major data portal, catalogue or reference dataset listed once"
+source_type,repository,"Data repositories registering DataCite DOIs (Zenodo, PANGAEA, Figshare, Dryad, agency archives and others)"
+source_type,agency catalogue,"NASA's Common Metadata Repository (NASA, NOAA, CEOS agencies and partners)"
+source_type,cloud platform,"Google Earth Engine, Microsoft Planetary Computer, Copernicus Data Space, Copernicus Climate Data Store, Registry of Open Data on AWS and STAC APIs"
+source_type,data portal,"data.europa.eu (geospatial records), data.gov.au and the Humanitarian Data Exchange"
+source_type,specialist archive,"OpenTopography, OpenAerialMap, WorldPop and geoBoundaries"
+source_type,data paper,Datasets described in data papers
+source_type,reference resource,"Curated portals, catalogues and reference datasets"
+aliases,DEM,"pattern: (?-i:\bDEMs?\b)|(?-i:\bDTMs?\b)|(?-i:\bDSMs?\b(?![-‐–](\d|I{1,3}V?|IV|V)\b|\s?\d+\b(?!\s?(m|cm|km|meters?|metres?)\b)|\s?\d{3,6}[A-Z]\b))|digital (elevation|terrain|surface) models?|\belevation models? ; not: discrete element|granular|\bcfd\b|\bmfix\b|\bedem\b|\bliggghts\b|\blammps\b|fluidi[sz]|powders?\b|(?-i:\bDSM\b) (criteria|diagnos)|psychiatr"
+aliases,elevation,pattern: \belevation\b|(?-i:\bDEMs?\b)|(?-i:\bDTMs?\b)|topograph\w*|\bterrain\b ; not: discrete element|granular|\bcfd\b|fluidi[sz]|powders?\b
+aliases,lidar,pattern: \blidar\b|laser scann\w*|point clouds?|(?-i:\bALS\b)|(?-i:\bTLS\b)
+aliases,UAV,pattern: \bUAVs?\b|(?-i:\bUAS\b)|\bdrones?\b|unmanned aerial|(?-i:\bRPAS\b)
+aliases,drone,pattern: \bUAVs?\b|(?-i:\bUAS\b)|\bdrones?\b|unmanned aerial|(?-i:\bRPAS\b)
+aliases,NDVI,pattern: \bNDVI\b|vegetation ind(ex|ices)|(?-i:\bEVI\b)
+aliases,land cover,pattern: land[- ]?(cover|use)|\blulc\b|\bcorine\b
+aliases,precipitation,pattern: precipitation|rainfall|\bIMERG\b|\bCHIRPS\b
+aliases,temperature,pattern: temperature|(?-i:\bLST\b)|(?-i:\bSST\b)
+aliases,soil moisture,pattern: soil moisture|\bSMAP\b|\bSMOS\b
+aliases,nighttime lights,pattern: night[- ]?time lights?|night ?lights|\bVIIRS DNB\b|(?-i:\bDMSP\b)
+aliases,population,pattern: population (density|grid|count|distribution)|gridded population|\bWorldPop\b|(?-i:\bGPW\b)|\bLandScan\b
+aliases,buildings,pattern: \bbuildings?\b|building footprints?
+aliases,roads,pattern: \broads?\b|road networks?|\bstreets?\b
+aliases,boundaries,pattern: administrative (boundar\w*|units?|divisions?|areas?)|\bboundar(y|ies)\b
+aliases,bathymetry,pattern: bathymetr\w*|seafloor|sea[- ]?bed|multibeam
+aliases,glacier,pattern: glacier\w*|ice (sheet|cap|velocity|thickness)
+aliases,SAR,pattern: (?-i:\bSAR\b)|(?-i:\bInSAR\b)|synthetic aperture radar|Sentinel[- ]?1
+aliases,hyperspectral,pattern: hyperspectral|imaging spectroscop\w*|\bEnMAP\b|(?-i:\bPRISMA\b)|\bAVIRIS\b
+aliases,orthophoto,pattern: orthophoto\w*|orthoimage\w*|orthomosaic\w*|aerial (photo\w*|images?|imagery)
+aliases,air quality,pattern: air (quality|pollution)|\bPM2\.?5\b|\bPM10\b|\bNO2\b|\bozone\b
+aliases,flood,pattern: \bfloods?\b|flooding|inundation
+aliases,wildfire,pattern: wild ?fires?|\bfires?\b|burn(ed|t) areas?
+aliases,reanalysis,pattern: reanalys\w*|\bERA5\b|\bMERRA\b
+aliases,CMIP,pattern: \bCMIP\d*\b|climate (model|projection)s?

@@ -1,0 +1,28 @@
+bibentry(
+  bibtype = "Manual",
+  header = "To cite the geodatacat package in publications, use:",
+  title = "{geodatacat}: Search a Global Catalogue of Geospatial Datasets",
+  author = c(person("Ehsan", "Rahimi"), person("Chuleui", "Jung")),
+  year = "2026",
+  note = paste("R package version", meta$Version),
+  url = "https://github.com/ehsanrahimi666/geodatacat",
+  textVersion = paste0(
+    "Rahimi, E., & Jung, C. (2026). geodatacat: Search a Global Catalogue of ",
+    "Geospatial Datasets. R package version ", meta$Version, ". ",
+    "https://github.com/ehsanrahimi666/geodatacat")
+)
+
+bibentry(
+  bibtype = "Misc",
+  header = "To cite the catalogue, use:",
+  title = "A global catalogue of geospatial datasets",
+  author = c(person("Ehsan", "Rahimi"), person("Chuleui", "Jung")),
+  year = "2026",
+  publisher = "Zenodo",
+  note = "Version 1.0.0",
+  doi = "10.5281/zenodo.25416037",
+  url = "https://doi.org/10.5281/zenodo.25416037",
+  textVersion = paste0(
+    "Rahimi, E., & Jung, C. (2026). A global catalogue of geospatial datasets ",
+    "(Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25416037")
+)

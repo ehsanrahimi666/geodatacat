@@ -1,0 +1,34 @@
+Package: geodatacat
+Type: Package
+Title: Search a Global Catalogue of Geospatial Datasets
+Version: 0.1.0
+Authors@R: c(
+    person("Ehsan", "Rahimi", email = "ehsanrahimi666@gmail.com",
+           role = c("aut", "cre"), comment = c(ORCID = "0000-0002-8401-472X")),
+    person("Chuleui", "Jung", email = "cjung@gknu.ac.kr", role = "aut"))
+Description: Search, filter, map, summarise, browse, export and cite the
+    entries of a global catalogue of datasets for geospatial analysis:
+    satellite and aerial imagery, maps and GIS layers, gridded climate,
+    soil, terrain, water, ocean and land-cover data, lidar and UAV surveys,
+    population, boundaries, infrastructure, hazards, pollution, energy and
+    mobility layers, and georeferenced observation networks, held in data
+    repositories, agency catalogues, cloud platforms and open-data portals.
+    Entries are found by free text, search aliases (such as DEM or UAV) or
+    DOI, and narrowed by theme, data type, platform, continent, bounding box
+    or point, spatial resolution, years covered, licence and access route;
+    series of scenes, tiles, stations and per-place files can be expanded into
+    their items, and the places covered can be mapped or exported as GeoJSON.
+    The full catalogue is downloaded once from its Zenodo release and cached.
+    Datasets not in a release can be found with live queries of the DataCite
+    API and of STAC APIs.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports: graphics, grDevices, jsonlite, stats, tools, utils
+Suggests: data.table, knitr, rmarkdown, shiny, testthat (>= 3.0.0)
+VignetteBuilder: knitr
+URL: https://github.com/ehsanrahimi666/geodatacat, https://ehsanrahimi666.github.io/geodatacat/
+BugReports: https://github.com/ehsanrahimi666/geodatacat/issues
+Config/testthat/edition: 3
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.1

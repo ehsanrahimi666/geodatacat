@@ -1,0 +1,88 @@
+---
+title: "Finding geospatial datasets with geodatacat"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Finding geospatial datasets with geodatacat}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r, include = FALSE}
+knitr::opts_chunk$set(collapse = TRUE, comment = "#>", fig.width = 7, fig.height = 3.6)
+```
+
+geodatacat searches a catalogue of datasets for geospatial analysis: satellite and
+aerial imagery, maps and GIS layers, gridded climate, soil, terrain, water, ocean
+and land-cover data, lidar and UAV surveys, population, boundaries,
+infrastructure, hazards and observation networks. Each entry is a dataset, a
+collection, or a series that groups the scenes, tiles, stations or per-place
+files of one product or publisher.
+
+This vignette uses the example subset shipped with the package. The full
+catalogue is downloaded once with `gd_download()`; afterwards `gd_catalogue()`
+reads the cached copy.
+
+```{r}
+library(geodatacat)
+cat <- gd_catalogue()
+gd_summary(cat, top = 5)
+```
+
+## Searching
+
+Free text follows a small syntax: words must all appear, `"quoted phrases"` are
+matched as written, `OR` joins alternatives, `-` excludes a word and `*` matches
+any ending. Common abbreviations are expanded: `"DEM"` also finds digital
+terrain and surface models (see `gd_vocabulary("aliases")`).
+
+```{r}
+dem <- gd_search("DEM", data = cat)
+head(dem[, c("title", "host", "resolution_m")], 5)
+floods <- gd_search(c("flood*", "satellite"), combine = "all", data = cat)
+nrow(floods)
+```
+
+## Filtering by theme, data type, place, resolution and time
+
+Filters can be applied to the catalogue or to search results. Bounding boxes
+are compared on the longitude circle, so boxes that cross the antimeridian and
+longitudes given from 0 to 360 are handled.
+
+```{r}
+korea <- gd_filter(cat, bbox = c(124, 33, 131, 39), bbox_mode = "contains", core = TRUE)
+nrow(korea)
+fine <- gd_filter(cat, type = "gridded data", resolution = c(0, 1000), period = c(2000, 2020))
+head(fine[, c("title", "resolution_m", "period_start", "period_end")], 5)
+```
+
+## Series and their items
+
+Series entries group items with their own records, such as the yearly files of
+a tide-gauge station or the plans of one municipality. `gd_items()` lists them
+(with the full release after `gd_download(items = TRUE)`).
+
+```{r}
+s <- cat[cat$record_class == "series", ]
+head(s[, c("title", "n_records")], 3)
+head(gd_items(s$entry_id[1])[, c("title", "link")], 3)
+```
+
+## Maps, exports and citations
+
+```{r}
+gd_map(gd_filter(cat, type = "lidar or point cloud"), main = "Lidar and point-cloud datasets")
+```
+
+`gd_export()` writes CSV, GeoJSON (one polygon per bounding box, for GIS
+software), RIS or BibTeX; `gd_cite()` returns citation records; `gd_browse()`
+writes a sortable HTML table and `gd_app()` starts an interactive search app.
+
+```{r}
+f <- tempfile(fileext = ".geojson")
+gd_export(utils::head(korea, 50), f)
+```
+
+## Beyond the release
+
+`gd_live()` queries the DataCite API and STAC APIs for datasets registered after
+a release; its results are not screened or classified.

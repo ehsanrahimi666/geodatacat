@@ -1,0 +1,74 @@
+url: https://ehsanrahimi666.github.io/geodatacat/
+
+template:
+  bootstrap: 5
+  light-switch: false
+  bslib:
+    primary: "#14524F"
+    secondary: "#E07A1F"
+    link-color: "#1B6F8C"
+    navbar-dark-color: "rgba(255, 255, 255, 0.85)"
+    navbar-dark-hover-color: "#F2B544"
+    code-color: "#8C4A12"
+    border-radius: 0.35rem
+    headings-font-weight: 600
+
+navbar:
+  bg: primary
+  type: dark
+  structure:
+    left: [intro, reference, news]
+    right: [search, github]
+
+home:
+  title: "geodatacat: search a global catalogue of geospatial datasets"
+  description: >
+    Search, filter, map and cite satellite products, maps and GIS layers,
+    gridded climate, terrain and land-cover data, lidar and UAV surveys and
+    observation networks held in repositories, agency catalogues, cloud
+    platforms and open-data portals.
+  sidebar:
+    structure: [links, license, citation, authors, dev]
+
+authors:
+  Ehsan Rahimi:
+    href: https://scholar.google.com/citations?user=vUdulZUAAAAJ
+  footer:
+    roles: [aut, cre]
+    text: "Developed by"
+
+reference:
+  - title: The catalogue
+    desc: Download a release, read it, or register a local copy.
+    contents:
+      - gd_download
+      - gd_releases
+      - gd_catalogue
+      - gd_set_catalogue
+      - gd_vocabulary
+  - title: Search
+    desc: Find entries by free text, aliases or DOI.
+    contents:
+      - gd_search
+      - gd_doi
+  - title: Narrow, sort and summarise
+    desc: Filter by theme, data type, place, bounding box, resolution, time, licence and access; order and describe the results.
+    contents:
+      - gd_filter
+      - gd_sort
+      - gd_count
+      - gd_summary
+      - gd_items
+  - title: Map, browse and export
+    desc: Map bounding boxes, look at results in the browser or an app, and export them.
+    contents:
+      - gd_map
+      - gd_browse
+      - gd_open
+      - gd_export
+      - gd_cite
+      - gd_app
+  - title: Beyond the catalogue
+    desc: Live queries of DataCite and STAC APIs for datasets that a release does not hold.
+    contents:
+      - gd_live
