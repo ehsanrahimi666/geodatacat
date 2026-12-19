@@ -52,9 +52,17 @@ gd_catalogue <- function(path = NULL) {
 }
 
 #' Read a CSV file of the catalogue or its series items, with data.table when it is installed
+#'
+#' data.table::fread() reads gzip files only when R.utils is installed; without
+#' R.utils the file is first decompressed to a temporary file with base R.
 #' @noRd
 read_table_file <- function(path) {
   if (requireNamespace("data.table", quietly = TRUE)) {
+    if (grepl("\\.gz$", path, ignore.case = TRUE) && !requireNamespace("R.utils", quietly = TRUE)) {
+      plain <- tempfile(fileext = ".csv")
+      on.exit(unlink(plain), add = TRUE)
+      path <- gunzip_file(path, plain)
+    }
     x <- data.table::fread(path, colClasses = "character", encoding = "UTF-8", na.strings = NULL, showProgress = FALSE)
     x <- as.data.frame(x, stringsAsFactors = FALSE)
   } else {
@@ -62,6 +70,21 @@ read_table_file <- function(path) {
                          encoding = "UTF-8")
   }
   x
+}
+
+#' Decompress a gzip file with base R, in chunks
+#' @noRd
+gunzip_file <- function(from, to) {
+  con_in <- gzfile(from, "rb")
+  on.exit(close(con_in), add = TRUE)
+  con_out <- file(to, "wb")
+  on.exit(close(con_out), add = TRUE)
+  repeat {
+    chunk <- readBin(con_in, "raw", n = 1e7)
+    if (length(chunk) == 0) break
+    writeBin(chunk, con_out)
+  }
+  to
 }
 
 #' Register a full catalogue release

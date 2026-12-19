@@ -28,3 +28,16 @@ test_that("releases are listed", {
   r <- gd_releases()
   expect_true(all(c("version", "doi", "url", "md5") %in% names(r)))
 })
+
+test_that("compressed files are read with or without R.utils", {
+  path <- system.file("extdata", "catalogue_example.csv.gz", package = "geodatacat")
+  direct <- utils::read.csv(path, stringsAsFactors = FALSE, colClasses = "character", na.strings = character(0),
+                            encoding = "UTF-8")
+  x <- geodatacat:::read_table_file(path)
+  expect_equal(dim(x), dim(direct))
+  expect_identical(x$entry_id, direct$entry_id)
+  plain <- tempfile(fileext = ".csv")
+  on.exit(unlink(plain))
+  geodatacat:::gunzip_file(path, plain)
+  expect_identical(readLines(plain, warn = FALSE), readLines(gzfile(path), warn = FALSE))
+})

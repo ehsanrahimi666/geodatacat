@@ -7,7 +7,7 @@
 
 [![R-CMD-check](https://github.com/ehsanrahimi666/geodatacat/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/ehsanrahimi666/geodatacat/actions/workflows/R-CMD-check.yaml)
 [![pkgdown](https://github.com/ehsanrahimi666/geodatacat/actions/workflows/pkgdown.yaml/badge.svg)](https://ehsanrahimi666.github.io/geodatacat/)
-[![version](https://img.shields.io/badge/version-0.1.0-14524F)](https://github.com/ehsanrahimi666/geodatacat/releases)
+[![version](https://img.shields.io/badge/version-0.1.1-14524F)](https://github.com/ehsanrahimi666/geodatacat/releases)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25416037.svg)](https://doi.org/10.5281/zenodo.25416037)
 [![license](https://img.shields.io/badge/license-MIT-E07A1F)](https://opensource.org/license/mit)
 <!-- badges: end -->
@@ -151,7 +151,7 @@ Rahimi, E. & Jung, C. (2026). A global catalogue of geospatial datasets
 <https://doi.org/10.5281/zenodo.25416037>
 
 Rahimi, E. & Jung, C. (2026). geodatacat: Search a Global Catalogue of
-Geospatial Datasets. R package version 0.1.0.
+Geospatial Datasets. R package version 0.1.1.
 <https://github.com/ehsanrahimi666/geodatacat>
 
 ## Licence

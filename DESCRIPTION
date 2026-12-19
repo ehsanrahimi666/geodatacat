@@ -1,7 +1,7 @@
 Package: geodatacat
 Type: Package
 Title: Search a Global Catalogue of Geospatial Datasets
-Version: 0.1.0
+Version: 0.1.1
 Authors@R: c(
     person("Ehsan", "Rahimi", email = "ehsanrahimi666@gmail.com",
            role = c("aut", "cre"), comment = c(ORCID = "0000-0002-8401-472X")),
@@ -25,7 +25,7 @@ License: MIT + file LICENSE
 Encoding: UTF-8
 Depends: R (>= 4.1.0)
 Imports: graphics, grDevices, jsonlite, stats, tools, utils
-Suggests: data.table, knitr, rmarkdown, shiny, testthat (>= 3.0.0)
+Suggests: data.table, knitr, R.utils, rmarkdown, shiny, testthat (>= 3.0.0)
 VignetteBuilder: knitr
 URL: https://github.com/ehsanrahimi666/geodatacat, https://ehsanrahimi666.github.io/geodatacat/
 BugReports: https://github.com/ehsanrahimi666/geodatacat/issues
